@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "title": "Hello",
+    "content": "Akhila madam garu",
+    "created_at": "2026-02-02T17:12:28.037902+00:00",
+    "updated_at": "2026-02-02T17:17:29.779233+00:00"
+  },
+  {
+    "id": 2,
+    "title": "Kopama",
+    "content": "naa paina",
+    "created_at": "2026-02-02T17:16:54.648543+00:00",
+    "updated_at": "2026-02-02T17:16:54.648543+00:00"
+  },
+  {
+    "id": 3,
+    "title": "Hello guruvu garu",
+    "content": "enduku vachindi antaru",
+    "created_at": "2026-02-02T17:18:08.824525+00:00",
+    "updated_at": "2026-02-02T17:18:08.824525+00:00"
+  },
+  {
+    "id": 4,
+    "title": "guruvu garu",
+    "content": "enduku vachindi antaru",
+    "created_at": "2026-02-02T17:18:19.251127+00:00",
+    "updated_at": "2026-02-02T17:18:19.251127+00:00"
+  },
+  {
+    "id": 5,
+    "title": "garu",
+    "content": "enduku vachindi antaru",
+    "created_at": "2026-02-02T17:18:27.068217+00:00",
+    "updated_at": "2026-02-02T17:18:27.068217+00:00"
+  },
+  {
+    "id": 6,
+    "title": "Rajasaab",
+    "content": "enduku vachindi antaru",
+    "created_at": "2026-02-02T17:18:37.427404+00:00",
+    "updated_at": "2026-02-02T17:18:37.427404+00:00"
+  },
+  {
+    "id": 7,
+    "title": "Spirit",
+    "content": "enduku vachindi antaru",
+    "created_at": "2026-02-02T17:18:44.202578+00:00",
+    "updated_at": "2026-02-02T17:18:44.202578+00:00"
+  }
+]
